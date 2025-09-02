@@ -1,0 +1,8 @@
+DB_HOST=mysql
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=example
+DB_NAME=expanders360
+MONGO_URI=mongodb://mongo:27017/expanders360
+JWT_SECRET=change-me
+PORT=3000
